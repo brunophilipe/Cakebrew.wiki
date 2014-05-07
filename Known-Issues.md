@@ -12,7 +12,7 @@ Cakebrew invokes the default user shell as a login shell so it imports the user'
 
 This syntax is not supported by some shells when invoked from an NSTask. The reason for this is not known. Cakebrew doesn't support the following shells:
 
- * `csh | tcsh` – Reason:
+ * `csh | tcsh` – Reason: When invoked from terminal it works. But...
 
    If invoked as `/bin/csh -l -c brew list --versions` returns `Unknown option: '-l'`.
 
