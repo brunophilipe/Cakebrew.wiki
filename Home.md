@@ -12,7 +12,7 @@ For general information about the app, please visit [www.cakebrew.com](https://w
 > (`/usr/local/bin` can be replaced with your brew's directory)<br>
 > this works for me. (I only have `~/.zshrc` in the beginning)
 
-Thanks user [neoesque](https://github.com/neoesque) for this information.
+Thanks user [neoesque](https://github.com/neoesque) for this information. Read more about this problem [here](https://github.com/brunophilipe/Cakebrew/issues/65#issuecomment-47220824).
 
 ## Details:
 
